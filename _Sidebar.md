@@ -1,0 +1,9 @@
+## Workflow
+- [Suggested workflow for including development in the alpha tags](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-including-development-in-the-alpha-tags)
+- [Suggested workflow for running coupled noresm2_5_alphaX simulations on Betzy](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm2_5_alphaX-simulations-on-Betzy)
+
+## Diagnostics
+- [Running diagnostics for the spectral element version of CAM](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-diagnostics-for-the-spectral-element-version-of-CAM)
+- [Running CLM diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics)
+
+## [Capturing case information](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/CaptureCase)
