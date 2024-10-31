@@ -2,13 +2,7 @@ Welcome to the noresm3_dev_simulations wiki!
 
 This wiki is dedicated for developers of NorESM2.5 and NorESM3 
 
-## Table of Contents
-
-- [Suggested workflow for including development in the alpha tags](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-including-development-in-the-alpha-tags)
-- [Suggested workflow for running coupled noresm2_5_alphaX simulations on Betzy](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm2_5_alphaX-simulations-on-Betzy)
-- [Capturing NorESM case information in this repository](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/CaptureCase)
-- [Running diagnostics for the spectral element version of CAM](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-diagnostics-for-the-spectral-element-version-of-CAM)
-- [Running CLM diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics)
+In addition to the tips below, see the sidebar for help and procedures on workflow, diagnostics, and case management.
 
 ## Particularly useful pages for NorESM3 code development:
 
