@@ -8,3 +8,5 @@
 - [Running CLM diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics)
 
 ## [Capturing case information](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/CaptureCase)
+
+## [Tuning](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Tuning)
