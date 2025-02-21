@@ -1,4 +1,4 @@
-This page is under construction.  It will give an overview (only a start) of possible tunable parameters.
+This page is under construction.  The aim is to give an overview (currently only a start) of possible tunable parameters.
 
 | Component | Parameter      | Standard value | Allowed range | Remark |
 |-----------|----------------|----------------|---------------|--------|
