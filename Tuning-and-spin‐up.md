@@ -17,8 +17,8 @@ List of primary and secondary contacts for each component
 
 List of possible tunable parameters.
 
-| Component | Parameter      | Standard value | Allowed range | How to modify | Remark |
-|-----------|----------------|----------------|---------------|---------------|--------|
-| CAM       | dust_emis_fact |                |               |               |        |   
-| CAM       | DCS            | 500.D-6        |               |               |        |
-| CAM       | club_c8        | 4.25           |               |               |        | 
+| Component | Parameter      | Purpose          | Standard value | Allowed range | How to modify | Remark |
+|-----------|----------------|------------------|----------------|---------------|---------------|--------|
+| CAM       | dust_emis_fact |                  |                |               |               |        |   
+| CAM       | DCS            |                  | 500.D-6        |               |               |        |
+| CAM       | club_c8        |                  | 4.25           |               |               |        | 
