@@ -12,6 +12,7 @@ List of primary and secondary contacts for each component
 | iHAMOCC            | J. Schwinger (jrsc@norceresearch.no)   | J. Tjiputra (jetj@norceresearch.no)    |               | 
 | CICE               | J. Debernard (jensd@met.no)            |                                        |               | 
 | FATES/CLM          | R. Fisher (rosie.fisher@cicero.oslo.no)| K. Aas (kjetil.aas@cicero.oslo.no)     |               | 
+| CISM               | H. Goelzer (heig@norceresearch.no)     | M. Petrini (mpet@norceresearch.no)     |               | 
 
 
 List of possible tunable parameters.
