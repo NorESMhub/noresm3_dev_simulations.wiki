@@ -6,7 +6,7 @@ List of primary and secondary contacts for each component
 
 | Component          | Primary                                | Secondary                              | Comments      | 
 |--------------------|----------------------------------------|----------------------------------------|---------------|
-| CAM (physics)      | Ø. Seland (oyvind.seland@met.no)       |                                        |               | 
+| CAM (physics)      | Ø. Seland (oyvind.seland@met.no)       | A. Gjermundsen (adag@met.no)           |               | 
 | CAM (chemistry)    | M. Schulz (michaels@met.no)            | D. Olivié (dirkjlo@met.no)             |               | 
 | BLOM               | M. Bentsen (mben@norceresearch.no)     |                                        |               | 
 | iHAMOCC            | J. Schwinger (jrsc@norceresearch.no)   | J. Tjiputra (jetj@norceresearch.no)    |               | 
