@@ -32,8 +32,8 @@
 
 6. Push your case to github by
 * Determine what branch your experiment **case directory** will live on (this is not related to the alphaXX tag you used to create your case). Current supported branches are:
-  * noresm25_preindust_coupled
-  * noresm25_preindust_amip
+  * noresm3_preindust_coupled
+  * noresm3_preindust_amip
 * Determine a case name for your run using the proposed naming convention of compset_alias.grid_alias.codeversion.somekindofinfo.yyyyymmdd (How is this different from the case name we alraty made with the alpha tag - I'm confused!)
 * Open an issue and fill out the template -- include a link to the branch in the issue (when pushed)
 * Create your case directory and using the script (where is this script) push your case directory to the branch
