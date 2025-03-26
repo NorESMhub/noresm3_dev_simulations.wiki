@@ -1,3 +1,11 @@
+## Before starting work on new development
+
+The NorESM repository includes [issues](https://github.com/NorESMhub/NorESM/issues) and [milestones](https://github.com/NorESMhub/NorESM/milestones) for planned upcoming NorESM tags. Corresponding issues and milestones may exist on component level as well, if something is planned for a specific NorESM tag. Check to see if your planned development is included in these issues and milestones.
+
+NorESM tags are managed by a "tag team", consisting of Steve (atmosphere), Matvey (land), Tomas (ocean) and Alok (coupled system). Please ping or contact tag team members if you wish to discuss model development that should go into a `NorESM3_0_alphaXX` tag.
+
+## Workflow for model development
+
 1. Use https://github.com/NorESMhub/noresm3_dev_simulations/issues
 2. Raise an issue. 
 3. Tag people. 
