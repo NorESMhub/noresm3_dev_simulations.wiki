@@ -6,9 +6,11 @@ In addition to the tips below, see the sidebar for help and procedures on workfl
 
 ## Particularly useful pages for NorESM3 code development:
 
-To start a new development simulation, [follow these steps](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm3_0_alphaX-simulations-on-Betzy)
+A [step-by-step guide](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm3_0_alphaX-simulations-on-Betzy) to start a new development simulation. 
 
-Discussions relevant to NorESM3 development and preparation for CMIP7 could be posted [here](https://github.com/NorESMhub/noresm3_dev_simulations/discussions)
+A [list of model test runs](https://github.com/NorESMhub/noresm3_dev_simulations/issues) for model spinup and tuning.
+
+A [discussions page](https://github.com/NorESMhub/noresm3_dev_simulations/discussions) for general issues relevant to NorESM3 development and preparation for CMIP7.
 
 ## NorESM resources for users and for getting started with NorESM
 For user documentation of released NorESM versions, please use [NorESM user guide](https://noresm-docs.readthedocs.io/en/noresm2/ )
