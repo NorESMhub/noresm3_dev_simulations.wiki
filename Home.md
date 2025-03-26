@@ -6,7 +6,7 @@ In addition to the tips below, see the sidebar for help and procedures on workfl
 
 ## Particularly useful pages for NorESM3 code development:
 
-To start a new development simulation, [follow these steps](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm2_5_alphaX-simulations-on-Betzy)
+To start a new development simulation, [follow these steps](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm3_0_alphaX-simulations-on-Betzy)
 
 Discussions relevant to NorESM3 development and preparation for CMIP7 could be posted [here](https://github.com/NorESMhub/noresm3_dev_simulations/discussions)
 
