@@ -6,12 +6,12 @@
 > git clone https://github.com/NorESMhub/NorESM.git <noresm-base>
 > cd <noresm-base>
 > git tag --list
-> git checkout noresm3_0_alphaxx
+> git checkout noresm3_0_alphaXX
 ````
 
 3. create a new case, e.g 
 ````
-./create_newcase --case <user_case_path>/n1850.ne30_tn14.some_kind_of_info.yyyymmdd --compset 1850_CAM%DEV%LT%NORESM%CAMoslo_CLM60%FATES-SP_CICE_BLOM%ECO_MOSART_DGLC%NOEVOLVE_SWAV_SESP --res ne30pg3_tn14 --project nnXXXXk --run-unsupported --mach betzy --compiler intel-oneapi
+./create_newcase --case <user_case_path>/n1850.ne30_tn14.<tag-info>.<some_kind_of_info>.yyyymmdd --compset 1850_CAM%DEV%LT%NORESM%CAMoslo_CLM60%FATES-SP_CICE_BLOM%ECO_MOSART_DGLC%NOEVOLVE_SWAV_SESP --res ne30pg3_tn14 --project nnXXXXk --run-unsupported --mach betzy --compiler intel-oneapi
 ````
 
 4. All changes in the env_*.xml files should be done with `./xmlchange`, e.g.
@@ -20,7 +20,6 @@
 ./xmlchange NTASKS_OCN=256
 ./xmlchange ROOTPE=0
 ./xmlchange ROOTPE_OCN=1920
-./xmlchange BLOM_VCOORD=cntiso_hybrid,BLOM_TURBULENT_CLOSURE=
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange STOP_N=7
 ./xmlchange REST_N=1
@@ -33,8 +32,8 @@
 
 6. Push your case to github by
 * Determine what branch your experiment **case directory** will live on (this is not related to the alphaXX tag you used to create your case). Current supported branches are:
-       * noresm25_preindust_coupled
-       * noresm25_preindust_amip
+  * noresm25_preindust_coupled
+  * noresm25_preindust_amip
 * Determine a case name for your run using the proposed naming convention of compset_alias.grid_alias.codeversion.somekindofinfo.yyyyymmdd (How is this different from the case name we alraty made with the alpha tag - I'm confused!)
 * Open an issue and fill out the template -- include a link to the branch in the issue (when pushed)
 * Create your case directory and using the script (where is this script) push your case directory to the branch
