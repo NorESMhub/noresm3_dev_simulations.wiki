@@ -6,7 +6,7 @@
 > git clone https://github.com/NorESMhub/NorESM.git <noresm-base>
 > cd <noresm-base>
 > git tag --list
-> git checkout noresm2_5_alphaxx
+> git checkout noresm3_0_alphaxx
 ````
 
 3. create a new case, e.g 
