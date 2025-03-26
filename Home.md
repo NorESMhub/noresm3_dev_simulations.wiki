@@ -10,7 +10,7 @@ A [step-by-step guide](https://github.com/NorESMhub/noresm3_dev_simulations/wiki
 
 A [list of model test runs](https://github.com/NorESMhub/noresm3_dev_simulations/issues) for model spinup and tuning.
 
-A [discussions page](https://github.com/NorESMhub/noresm3_dev_simulations/discussions) for general issues relevant to NorESM3 development and preparation for CMIP7.
+A [discussions page](https://github.com/NorESMhub/noresm3_dev_simulations/discussions) for topics relevant to NorESM3 development and preparation for CMIP7.
 
 ## NorESM resources for users and for getting started with NorESM
 For user documentation of released NorESM versions, please use [NorESM user guide](https://noresm-docs.readthedocs.io/en/noresm2/ )
