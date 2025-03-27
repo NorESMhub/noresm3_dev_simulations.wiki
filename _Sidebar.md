@@ -5,8 +5,8 @@
 
 ## Diagnostics
 - [NorESM3 diagnostics packages](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/NorESM3-diagnostics-packages)
-- [Running diagnostics for the spectral element version of CAM](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-diagnostics-for-the-spectral-element-version-of-CAM)
-- [Running CLM diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics)
+   + [Running diagnostics for the spectral element version of CAM](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-diagnostics-for-the-spectral-element-version-of-CAM)
+   + [Running CLM diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-CLM-diagnostics)
 
 ## [Capturing case information](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/CaptureCase)
 
