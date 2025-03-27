@@ -24,4 +24,4 @@ alias diag_run="/diagnostics/noresm/bin/diag_run"   (NIRD ipcc node)
 diag_run -m blom,cice,hamocc,ctsm -c1 <case_name> -i1 <case_path> -s1 <start_year> -e1 <end_year>
 ```
 
-See all options 
+Run `diag_run -h` to see all options.
