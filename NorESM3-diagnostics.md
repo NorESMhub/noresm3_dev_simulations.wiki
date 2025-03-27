@@ -5,3 +5,17 @@ A [NorESM diagnostics](https://github.com/NorESMhub/NorESM-Diagnostics) toolbox 
 * Running ILAMB for land diagnostics
 * Running CUPiD diagnostics
 
+## Suggested diagnostics runs for test simulations
+
+For each tag version of NorESM3, we should produce a PI control run and provide some standard diagnostics. Normally we will only run this for about 30 years, but in some cases this can be extended.
+
+### For short (~30 year) simulations
+
+* Run diagnostics with comparison to observational datasets
+* Run diagnostics with comparison to last tag version of NorESM3
+
+### For longer simulations
+
+* Run last 30 year segment with comparison to observational datasets
+* Run last 30 year segment with comparison to prior 60-30 year segment
+
