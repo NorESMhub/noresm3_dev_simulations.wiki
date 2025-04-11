@@ -25,5 +25,7 @@ NorESM tags are managed by a "tag team", consisting of Steve (atmosphere), Matve
    - create or link to relevant milestone
    - add label "code release" and indicate a start and end date for the development
    - After creating the issue, make sure the status is "To Do"
+2. After introducing code changes, run the system regressions tests to ensure that things are working as expected.
+3. Once all code changes have been included in the repository, it is time to tag the code version. Make sure to include the "annotated" option when tagging versions in the NorESMhub project. This feature is not well supported in gitHub, so it is advised to create the tag in a local copy of the repository and push the tag to gitHub.
 
 
