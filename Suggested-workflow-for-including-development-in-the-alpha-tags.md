@@ -20,4 +20,7 @@ NorESM tags are managed by a "tag team", consisting of Steve (atmosphere), Matve
 1. Create an issue with the suggested tag name
    - check that the tag name is consistent with conventions used for the repository
    - describe the purpose for the tag, and link to PRs (if already existing)
-   
+   - link to projects "NorESM development" and "NorESM3.0 model development - tags"
+   - create or link to relevant milestone
+
+
