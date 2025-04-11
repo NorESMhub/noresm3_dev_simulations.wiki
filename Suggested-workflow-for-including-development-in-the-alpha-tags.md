@@ -14,3 +14,10 @@ NorESM tags are managed by a "tag team", consisting of Steve (atmosphere), Matve
 6. Upload case directory to github (we need to include Steve's recipe)
 7. If there are issues that occur in the run - please add them to the discussions page
 8. Upcoming simulations can be discussed in the discussions as well to coordinate priorities
+
+## Creating a new tag at component level or in the NorESM repository
+
+1. Create an issue with the suggested tag name
+   - check that the tag name is consistent with conventions used for the repository
+   - describe the purpose for the tag, and link to PRs (if already existing)
+   
