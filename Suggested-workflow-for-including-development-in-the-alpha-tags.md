@@ -17,10 +17,13 @@ NorESM tags are managed by a "tag team", consisting of Steve (atmosphere), Matve
 
 ## Creating a new tag at component level or in the NorESM repository
 
-1. Create an issue with the suggested tag name
-   - check that the tag name is consistent with conventions used for the repository
-   - describe the purpose for the tag, and link to PRs (if already existing)
+1. Create an issue  for the planned tag
+   - The title should begin with the name of the planned tag (e.g., noresm3_0_alphaXX or noresm3_0_betaXX).
+   - The description box should include all the new features, tunings, input data sets, and externals updates that will be included in this tag.
+   - Each external update description should include a link to the related issue in that component (i.e., a planned tag issue in that component's issues page)
    - link to projects "NorESM development" and "NorESM3.0 model development - tags"
    - create or link to relevant milestone
+   - add label "code release" and indicate a start and end date for the development
+   - After creating the issue, make sure the status is "To Do"
 
 
