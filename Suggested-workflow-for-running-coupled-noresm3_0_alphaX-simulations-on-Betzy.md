@@ -7,6 +7,7 @@
 > cd <noresm-base>
 > git tag --list
 > git checkout noresm3_0_alphaXX
+> ./bin/git-fleximod update
 ````
 
 3. create a new case, e.g 
