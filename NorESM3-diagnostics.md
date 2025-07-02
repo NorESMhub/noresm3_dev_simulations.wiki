@@ -3,6 +3,7 @@ A [NorESM diagnostics](https://github.com/NorESMhub/NorESM-Diagnostics) toolbox 
 * Running the [NorESM2 diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/NorESM2-diagnostics-package) package for ocean and sea ice (and land?)
 * Running [ADF diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/ADF-diagnostics) for atmopsheric component
 * Running [XESMF based CLM-FATES diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/XESMF-CLM-FATES-diagnostics) for the land component
+* Running [NorESM Quick and Dirty Diagnostics](https://github.com/maritsandstad/noresm_qad_diagnostic), to get one-pager timeseries
 * Running ILAMB diagnostics for land component
 * Running CUPiD diagnostics
 
