@@ -43,3 +43,7 @@ cp ${RESTDIR}/${RESTDATE}-00000/* ${RUNDIR}
 ./xmlchange RUN_REFDATE=${RESTDATE}  
 ./xmlchange DRV_RESTART_POINTER="rpointer.cpl.${RESTDATE}-00000"
 ```
+
+## Archive and compress job scripts
+
+In NorESM2, the archive and compression scripts were run together in a single `case.st_archive` job. For NorESM3 these processes are in two separate jobs, `case.st_arcive` and `case.compress`, hence each simulation job spawns 3 tasks instead of 2 tasks in the HPC queue system. This does not have much practical implications from a user perspective, except that each of these tasks have their own `task_count`, `tasks_per_node` and `walltime` parameters.
