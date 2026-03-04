@@ -3,6 +3,7 @@
 - [Suggested workflow for including development in the alpha tags](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-including-development-in-the-alpha-tags)
 - [Suggested workflow for running coupled noresm3_0_alphaX simulations on Betzy](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Suggested-workflow-for-running-coupled-noresm3_0_alphaX-simulations-on-Betzy)
 - [Workflow changes between NorESM2 and NorESM3](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Workflow-changes-between-NorESM2-and-NorESM3)
+- [Running NorESM on Olivia](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-NorESM-on-Olivia)
 
 ## Diagnostics
 - [NorESM3 diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/NorESM3-diagnostics)
