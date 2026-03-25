@@ -43,3 +43,11 @@ On Olivia, the work directory is connected to a specific project
 ```
 /cluster/work/projects/<NN-PROJECT>/<USERNAME>/
 ```
+
+
+## Staging data on Olivia from Nird
+
+Please refer to Sigma2 documentation pages for updated information:
+* [Data staging and data integration between NIRD and Olivia](https://documentation.sigma2.no/hpc_machines/olivia/olivia-nird.html)
+* [Staging In / Out Files from / to NIRD using Slurm](https://documentation.sigma2.no/jobs/job_scripts/stage_in_stage_out.html#stage-in-stage-out)
+
