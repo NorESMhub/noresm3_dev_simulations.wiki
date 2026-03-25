@@ -22,6 +22,11 @@ The save name `mod_noresm` is a personal preference for the module collection li
 module savelist
 ```
 
+### Load modules in run scripts
+
+If you do setup/build/run for NorESM through a run script (highly recommended!) it is also a option to include the module loading as part of this script. Just copy the required "module load <module_name>" lines into your script.
+
+
 ## No shared noresm directory
 
 Currently we do not have access to a large shared storage space for noresm input data. The most important input data should be available from
