@@ -21,6 +21,10 @@ The save name `mod_noresm` is a personal preference for the module collection li
 ```
 module savelist
 ```
+To see what modules are included in a named collection, run
+```
+module describe <list name>
+```
 
 ### Load modules in run scripts
 
