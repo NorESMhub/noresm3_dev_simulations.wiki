@@ -1,11 +1,11 @@
 ADF is a diagnostic framework for CAM provided by the Atmosphere Model Working Group (AMWG). We have a [NorESM-specific repository branch of ADF](https://github.com/NorESMhub/ADF/tree/noresm) on NorESMhub. ADF is based on Python scripts that work with standard CAM output, and a user need only to provide a case-specific config file to run ADF.
 
-## Running ADF on the NIRD ipcc node
+## Running ADF on the NIRD IPCC node
 
 1. Activate the conda environment for ADF
 
 ```
-conda activate /diagnostics/ADF/envs/adf_v0.11/
+conda activate /diagnostics/ADF-env/adf_v0.13
 ```
 
 2. Modify your config file, e.g. `config_noresm.yaml`
