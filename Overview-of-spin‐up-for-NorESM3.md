@@ -24,20 +24,20 @@ Offline spinup of BLOM/CICE/iHAMOCC
 
 Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117, but resetting start year to 1:
 
-| case | years |
-|---|---|
-| n1850.ne16pg3_tn14.noresm3_0_beta09.2025-12-19 | 1-50 |
-| n1850.ne16pg3_tn14.noresm3_0_beta09.LandSpinup.2025-12-24 | 51-135 |
-| n1850.ne16pg3_tn14.noresm3_0_beta09.Run3.2025-12-30 | 136-220 |
-| n1850.ne16pg3_tn14.noresm3_0_beta09.Run4.2026-01-06 | 221-250 |
-| n1850.ne16pg3_tn14.noresm3_0_beta09.Run5.2026-01-08 | 251-405 |
-| n1850.ne16pg3_tn14.noresm3_0_beta10.Run6.2026-01-23 | 406-455 |
-| n1850.ne16pg3_tn14.noresm3_0_beta10.Run7.2026-01-26 | 456-585 |
-| n1850.ne16pg3_tn14.noresm3_0_beta11.Run8.2026-02-07 | 586-810 |
-| n1850.ne16pg3_tn14.noresm3_0_beta12.Run9.2026-03-11 | 811-925 |
-| n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260717 | 926-1005 |
-| n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260723 | 1006-1105 |
-| n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2.20260730 | 1106-1245 |
-| n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2_cplhist.20260806 | 1246-1345 |
-| n1850Gaxg.ne16pg3_tn14_ais8gris4.noresm3_0_beta22.492.ref490.20260811 | 1346-1405 |
-| n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820 | 1406-1515 |
+| issue | case | years |
+|---|---|---|
+| [#297](https://github.com/NorESMhub/noresm3_dev_simulations/issues/297) | n1850.ne16pg3_tn14.noresm3_0_beta09.2025-12-19 | 1-50 |
+| [#308](https://github.com/NorESMhub/noresm3_dev_simulations/issues/308) | n1850.ne16pg3_tn14.noresm3_0_beta09.LandSpinup.2025-12-24 | 51-135 |
+| [#311](https://github.com/NorESMhub/noresm3_dev_simulations/issues/311) | n1850.ne16pg3_tn14.noresm3_0_beta09.Run3.2025-12-30 | 136-220 |
+| [#314](https://github.com/NorESMhub/noresm3_dev_simulations/issues/314) | n1850.ne16pg3_tn14.noresm3_0_beta09.Run4.2026-01-06 | 221-250 |
+| [#316](https://github.com/NorESMhub/noresm3_dev_simulations/issues/316) | n1850.ne16pg3_tn14.noresm3_0_beta09.Run5.2026-01-08 | 251-405 |
+| [#326](https://github.com/NorESMhub/noresm3_dev_simulations/issues/326) | n1850.ne16pg3_tn14.noresm3_0_beta10.Run6.2026-01-23 | 406-455 |
+| [#332](https://github.com/NorESMhub/noresm3_dev_simulations/issues/332) | n1850.ne16pg3_tn14.noresm3_0_beta10.Run7.2026-01-26 | 456-585 |
+| [#338](https://github.com/NorESMhub/noresm3_dev_simulations/issues/338) | n1850.ne16pg3_tn14.noresm3_0_beta11.Run8.2026-02-07 | 586-810 |
+| [#365](https://github.com/NorESMhub/noresm3_dev_simulations/issues/365) | n1850.ne16pg3_tn14.noresm3_0_beta12.Run9.2026-03-11 | 811-925 |
+| [#481](https://github.com/NorESMhub/noresm3_dev_simulations/issues/481) | n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260717 | 926-1005 |
+| [#483](https://github.com/NorESMhub/noresm3_dev_simulations/issues/483) | n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260723 | 1006-1105 |
+| [#487](https://github.com/NorESMhub/noresm3_dev_simulations/issues/487) | n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2.20260730 | 1106-1245 |
+| [#490](https://github.com/NorESMhub/noresm3_dev_simulations/issues/490) | n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2_cplhist.20260806 | 1246-1345 |
+| [#492](https://github.com/NorESMhub/noresm3_dev_simulations/issues/492) | n1850Gaxg.ne16pg3_tn14_ais8gris4.noresm3_0_beta22.492.ref490.20260811 | 1346-1405 |
+| [#507](https://github.com/NorESMhub/noresm3_dev_simulations/issues/507) | n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820 | 1406-1515 |
