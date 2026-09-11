@@ -2,19 +2,19 @@
 
 OMIP spinup from initial conditions
 
-| case | years |
-|---|---|
-|NOIIAJRARYF8485OC_TL319_tn14_beta02_blom_v1.12.0_20250904 | 1-100
+| issue | case | years |
+|---|---|---|
+| [#233](https://github.com/NorESMhub/noresm3_dev_simulations/issues/233) | NOIIAJRARYF8485OC_TL319_tn14_beta02_blom_v1.12.0_20250904 | 1-100 |
 
 Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of NOIIAJRARYF8485OC_TL319_tn14_beta02_blom_v1.12.0_20250904, but resetting start year to 1:
 
-| case | years |
-|---|---|
-| n1850.ne16_tn14.noresm3_0_beta03_rafsipmasstonum.20250930 | 1-60 |
-| n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10 | 61-120 |
-| n1850.ne16pg3_tn14.noresm3_0_beta03a.landAndCAMupdate.2025-10-16 | 121-230 |
-| n1850.ne16pg3_tn14.noresm3_0_beta03b.BLOMalbAndBrine.2025-10-24 | 231-290 |
-| n1850.ne16pg3_tn14.noresm3_0_beta03b.CPLHIST.2025-10-29 | 291-350 |
+| issue |case | years |
+|---|---|---|
+| [#241](https://github.com/NorESMhub/noresm3_dev_simulations/issues/241) | n1850.ne16_tn14.noresm3_0_beta03_rafsipmasstonum.20250930 | 1-60 |
+| [#246](https://github.com/NorESMhub/noresm3_dev_simulations/issues/246) | n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10 | 61-120 |
+| [#250](https://github.com/NorESMhub/noresm3_dev_simulations/issues/250) | n1850.ne16pg3_tn14.noresm3_0_beta03a.landAndCAMupdate.2025-10-16 | 121-230 |
+| [#255](https://github.com/NorESMhub/noresm3_dev_simulations/issues/255) | n1850.ne16pg3_tn14.noresm3_0_beta03b.BLOMalbAndBrine.2025-10-24 | 231-290 |
+| [#259](https://github.com/NorESMhub/noresm3_dev_simulations/issues/259) | n1850.ne16pg3_tn14.noresm3_0_beta03b.CPLHIST.2025-10-29 | 291-350 |
 
 Offline spinup of BLOM/CICE/iHAMOCC
 
