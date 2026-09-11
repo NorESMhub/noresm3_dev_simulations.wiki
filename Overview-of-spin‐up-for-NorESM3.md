@@ -1,0 +1,41 @@
+OMIP spinup from initial conditions
+
+| case | years |
+|---|---|
+|NOIIAJRARYF8485OC_TL319_tn14_beta02_blom_v1.12.0_20250904 | 1-100
+
+Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of NOIIAJRARYF8485OC_TL319_tn14_beta02_blom_v1.12.0_20250904, but resetting start year to 1:
+
+| case | years |
+|---|---|
+| n1850.ne16_tn14.noresm3_0_beta03_rafsipmasstonum.20250930 | 1-60 |
+| n1850.ne16pg3_tn14.hybrid_fates-nocomp.noresm3_0_beta03a.2025-10-10 | 61-120 |
+| n1850.ne16pg3_tn14.noresm3_0_beta03a.landAndCAMupdate.2025-10-16 | 121-230 |
+| n1850.ne16pg3_tn14.noresm3_0_beta03b.BLOMalbAndBrine.2025-10-24 | 231-290 |
+| n1850.ne16pg3_tn14.noresm3_0_beta03b.CPLHIST.2025-10-29 | 291-350 |
+
+Offline spinup of BLOM/CICE/iHAMOCC
+
+| case | years |
+|---|---|
+| n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117 | 351-750 |
+
+Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117, but resetting start year to 1:
+
+| case | years |
+|---|---|
+| n1850.ne16pg3_tn14.noresm3_0_beta09.2025-12-19 | 1-50 |
+| n1850.ne16pg3_tn14.noresm3_0_beta09.LandSpinup.2025-12-24 | 51-135 |
+| n1850.ne16pg3_tn14.noresm3_0_beta09.Run3.2025-12-30 | 136-220 |
+| n1850.ne16pg3_tn14.noresm3_0_beta09.Run4.2026-01-06 | 221-250 |
+| n1850.ne16pg3_tn14.noresm3_0_beta09.Run5.2026-01-08 | 251-405 |
+| n1850.ne16pg3_tn14.noresm3_0_beta10.Run6.2026-01-23 | 406-455 |
+| n1850.ne16pg3_tn14.noresm3_0_beta10.Run7.2026-01-26 | 456-585 |
+| n1850.ne16pg3_tn14.noresm3_0_beta11.Run8.2026-02-07 | 586-810 |
+| n1850.ne16pg3_tn14.noresm3_0_beta12.Run9.2026-03-11 | 811-925 |
+| n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260717 | 926-1005 |
+| n1850.ne16pg3_tn14.noresm3_0_beta21.bdmc2_1p2.20260723 | 1006-1105 |
+| n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2.20260730 | 1106-1245 |
+| n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2_cplhist.20260806 | 1246-1345 |
+| n1850Gaxg.ne16pg3_tn14_ais8gris4.noresm3_0_beta22.492.ref490.20260811 | 1346-1405 |
+| n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820 | 1406-1515 |
