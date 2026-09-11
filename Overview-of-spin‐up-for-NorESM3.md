@@ -22,7 +22,9 @@ Offline spinup of BLOM/CICE/iHAMOCC
 |---|---|---|
 | [#269](https://github.com/NorESMhub/noresm3_dev_simulations/issues/269) | n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117 | 351-750 |
 
-Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117, but resetting start year to 1:
+## Fully coupled spin-up
+
+- Continuation fully coupled with BLOM/CICE/iHAMOCC inicon from end of n1850.ne16_tn14.BLOM_cplhist_hybrid.noresm3_0_beta06.20251117, but resetting start year to 1
 
 | issue | case | years |
 |---|---|---|
