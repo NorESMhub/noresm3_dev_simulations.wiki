@@ -15,4 +15,5 @@
 
 ## [Capturing case information](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/CaptureCase)
 
-## [Tuning and spin-up](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Tuning)
+## [Tuning and spin-up](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Tuning-and-spin\-up)
+
