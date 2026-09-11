@@ -1,3 +1,5 @@
+## BLOM/iHAMOCC and CICE spin-up
+
 OMIP spinup from initial conditions
 
 | case | years |
