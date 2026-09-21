@@ -42,7 +42,7 @@ Offline spinup of BLOM/CICE/iHAMOCC
 | [#487](https://github.com/NorESMhub/noresm3_dev_simulations/issues/487) | n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2.20260730 | 1106-1245 |
 | [#490](https://github.com/NorESMhub/noresm3_dev_simulations/issues/490) | n1850.ne16pg3_tn14.noresm3_0_beta22.bdmc2_1p2_cplhist.20260806 | 1246-1345 |
 | [#492](https://github.com/NorESMhub/noresm3_dev_simulations/issues/492) | n1850Gaxg.ne16pg3_tn14_ais8gris4.noresm3_0_beta22.492.ref490.20260811 | 1346-1405 |
-| [#507](https://github.com/NorESMhub/noresm3_dev_simulations/issues/507) | n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820  (???) | 1406-1515 |
+| [#507](https://github.com/NorESMhub/noresm3_dev_simulations/issues/507) | n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820  (not part of spinup???) | 1406-1515 |
 | [#511](https://github.com/NorESMhub/noresm3_dev_simulations/issues/511) | n1850GaxgGHG.LM.nor30b24.511.20260904 | 1406-1425 |
 | [#516](https://github.com/NorESMhub/noresm3_dev_simulations/issues/516) | n1850GaxgGHG.LM.nor30b24.516.20260909 | 1426-1455 |
 | [#517](https://github.com/NorESMhub/noresm3_dev_simulations/issues/517) | n1850GaxgGHG.LM.nor30b24.517.2026090411 | 1456- |
