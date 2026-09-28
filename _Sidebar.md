@@ -17,4 +17,4 @@
 
 ## Tuning and spin-up
 - [NorESM3-LM spin-up](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Overview-of-spin%E2%80%90up-for-NorESM3%E2%80%90LM)
-
+- [NorESM3-MM spin-up](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Overview-of-spin%E2%80%90up-for-NorESM3%E2%80%90MM)
