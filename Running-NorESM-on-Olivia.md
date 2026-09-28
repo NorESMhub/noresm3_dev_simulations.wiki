@@ -7,7 +7,7 @@ Olivia provides different module stacks with software and libraries provided by 
 - First time use:
 ```
 module purge
-module load NRIS/CPU
+module load NRIS/Login
 module load Python/3.12.3-GCCcore-13.3.0
 module save mod_noresm
 ```
