@@ -47,7 +47,7 @@ Offline spinup of BLOM/CICE/iHAMOCC
 | [#516](https://github.com/NorESMhub/noresm3_dev_simulations/issues/516) | n1850GaxgGHG.LM.nor30b24.516.20260909 | 1426-1455 |
 | [#517](https://github.com/NorESMhub/noresm3_dev_simulations/issues/517) | n1850GaxgGHG.LM.nor30b24.517.2026090411 | 1456-1525 |
 | [#525](https://github.com/NorESMhub/noresm3_dev_simulations/issues/525) | n1850GaxgGHG.LM.nor30b24.525.20260923 | 1526-1571 |
-| [#526](https://github.com/NorESMhub/noresm3_dev_simulations/issues/526) | n1850GaxgGHG.LM.nor30b25.526.redout.20260928 | 1526-15245|
+| [#526](https://github.com/NorESMhub/noresm3_dev_simulations/issues/526) | n1850GaxgGHG.LM.nor30b25.526.redout.20260928 | 1526-1545|
 | [#528](https://github.com/NorESMhub/noresm3_dev_simulations/issues/528) | n1850GaxgGHG.LM.nor30b25.528.20260928 | 1526-1610 |
 
 ## Fully coupled emission-driven spin-up
