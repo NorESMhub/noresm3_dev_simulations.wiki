@@ -55,5 +55,4 @@ Offline spinup of BLOM/CICE/iHAMOCC
 | issue | case | years |
 |---|---|---|
 | [#523](https://github.com/NorESMhub/noresm3_dev_simulations/issues/523) | n1850esmGaxgGHG.LM.n30b25.20260928 | 1526-1585 |
-| [#529](https://github.com/NorESMhub/noresm3_dev_simulations/issues/529) | n1850esmGaxgGHG.LM.n30b25.529.20261002
- | 1566-1635 |
+| [#529](https://github.com/NorESMhub/noresm3_dev_simulations/issues/529) | n1850esmGaxgGHG.LM.n30b25.529.20261002 | 1566-1635 |
