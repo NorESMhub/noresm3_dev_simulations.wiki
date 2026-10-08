@@ -45,4 +45,15 @@ Offline spinup of BLOM/CICE/iHAMOCC
 | [#507](https://github.com/NorESMhub/noresm3_dev_simulations/issues/507) | n1850.LM.n30b23.507.GAaxg_lnd_ic.20260820  (not part of spinup???) | 1406-1515 |
 | [#511](https://github.com/NorESMhub/noresm3_dev_simulations/issues/511) | n1850GaxgGHG.LM.nor30b24.511.20260904 | 1406-1425 |
 | [#516](https://github.com/NorESMhub/noresm3_dev_simulations/issues/516) | n1850GaxgGHG.LM.nor30b24.516.20260909 | 1426-1455 |
-| [#517](https://github.com/NorESMhub/noresm3_dev_simulations/issues/517) | n1850GaxgGHG.LM.nor30b24.517.2026090411 | 1456- |
+| [#517](https://github.com/NorESMhub/noresm3_dev_simulations/issues/517) | n1850GaxgGHG.LM.nor30b24.517.2026090411 | 1456-1525 |
+| [#525](https://github.com/NorESMhub/noresm3_dev_simulations/issues/525) | n1850GaxgGHG.LM.nor30b24.525.20260923 | 1526-1571 |
+| [#526](https://github.com/NorESMhub/noresm3_dev_simulations/issues/526) | n1850GaxgGHG.LM.nor30b25.526.redout.20260928 | 1526-15245|
+| [#528](https://github.com/NorESMhub/noresm3_dev_simulations/issues/528) | n1850GaxgGHG.LM.nor30b25.528.20260928 | 1526-1610 |
+
+## Fully coupled emission-driven spin-up
+
+| issue | case | years |
+|---|---|---|
+| [#523](https://github.com/NorESMhub/noresm3_dev_simulations/issues/523) | n1850esmGaxgGHG.LM.n30b25.20260928 | 1526-1585 |
+| [#529](https://github.com/NorESMhub/noresm3_dev_simulations/issues/529) | n1850esmGaxgGHG.LM.n30b25.529.20261002
+ | 1566-1635 |
