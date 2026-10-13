@@ -13,5 +13,14 @@ If you want to use dedicated cmip7 reservation on olivia or betzy:
   -  on betzy:
     ```
     #SBATCH  --partition=normal
-    #SBATCH  --reservation=CMIP7_olivia
+    #SBATCH  --reservation=CMIP7
+    ```
+- Once your job has been submitted to the queue, you can check that is designated to the reserved nodes by running the following command:
+  - on olivia:
+    ```
+    squeue -R CMIP7_olivia
+    ```
+  - on betzy
+    ```
+    squeue -R CMIP7
     ```
