@@ -5,7 +5,7 @@
 - [Workflow changes between NorESM2 and NorESM3](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Workflow-changes-between-NorESM2-and-NorESM3)
 - [Running NorESM on Olivia](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Running-NorESM-on-Olivia)
 - [Contributing a development simulation](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Contributing-a-development-simulation)
-- [Using reserved cmip7 nodes](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Cheking-out-cmip7-reservation-for-you-case.)
+- [Using reserved cmip7 nodes](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/Using-cmip7-reservation-for-your-case.)
 
 ## Diagnostics
 - [NorESM3 diagnostics](https://github.com/NorESMhub/noresm3_dev_simulations/wiki/NorESM3-diagnostics)
