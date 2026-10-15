@@ -28,7 +28,7 @@ module describe <list name>
 
 ### Load modules in run scripts
 
-If you do setup/build/run for NorESM through a run script (highly recommended!) it is also a option to include the module loading as part of this script. Just copy the required "module load <module_name>" lines into your script.
+If you do setup/build/run for NorESM through a run script (highly recommended!) it is also an option to include the module loading as part of this script. Just copy the required `module load <module_name>` lines into your script.
 
 
 ## No shared noresm directory
